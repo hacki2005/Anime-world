@@ -1,0 +1,1871 @@
+[
+  {
+    "malId": 52991,
+    "title": "Sousou no Frieren",
+    "url": "https://myanimelist.net/anime/52991/Sousou_no_Frieren",
+    "poster": "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg",
+    "score": "9.24",
+    "year": 2023,
+    "character": "Frieren",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/7/525105.jpg",
+    "genres": [
+      "Adventure",
+      "Award Winning",
+      "Drama",
+      "Fantasy",
+      "Shounen"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 5114,
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "url": "https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood",
+    "poster": "https://cdn.myanimelist.net/images/anime/1208/94745l.jpg",
+    "score": "9.11",
+    "year": 2009,
+    "character": "Edward Elric",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/9/72533.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Military",
+      "Shounen"
+    ],
+    "studio": "Bones"
+  },
+  {
+    "malId": 9253,
+    "title": "Steins;Gate",
+    "url": "https://myanimelist.net/anime/9253/Steins_Gate",
+    "poster": "https://cdn.myanimelist.net/images/anime/1935/127974l.jpg",
+    "score": "9.07",
+    "year": 2011,
+    "character": "Rintarou Okabe",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/122643.jpg",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Suspense",
+      "Adult Cast",
+      "Psychological",
+      "Time Travel"
+    ],
+    "studio": "White Fox"
+  },
+  {
+    "malId": 38524,
+    "title": "Shingeki no Kyojin Season 3 Part 2",
+    "url": "https://myanimelist.net/anime/38524/Shingeki_no_Kyojin_Season_3_Part_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1517/100633l.jpg",
+    "score": "9.06",
+    "year": 2019,
+    "character": "Levi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/241413.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Suspense",
+      "Gore",
+      "Military",
+      "Survival",
+      "Shounen"
+    ],
+    "studio": "Wit Studio"
+  },
+  {
+    "malId": 57555,
+    "title": "Chainsaw Man Movie: Reze-hen",
+    "url": "https://myanimelist.net/anime/57555/Chainsaw_Man_Movie__Reze-hen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1763/150638l.jpg",
+    "score": "9.05",
+    "year": 2025,
+    "character": "Denji",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/3/492407.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Gore",
+      "Urban Fantasy",
+      "Shounen"
+    ],
+    "studio": "MAPPA"
+  },
+  {
+    "malId": 39486,
+    "title": "Gintama: The Final",
+    "url": "https://myanimelist.net/anime/39486/Gintama__The_Final",
+    "poster": "https://cdn.myanimelist.net/images/anime/1245/116760l.jpg",
+    "score": "9.05",
+    "year": 2021,
+    "character": "Gintoki Sakata",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/15/241479.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Sci-Fi",
+      "Gag Humor",
+      "Historical",
+      "Parody",
+      "Samurai",
+      "Shounen"
+    ],
+    "studio": "Bandai Namco Pictures"
+  },
+  {
+    "malId": 61316,
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+    "url": "https://myanimelist.net/anime/61316/Re_Zero_kara_Hajimeru_Isekai_Seikatsu_4th_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1540/155824l.jpg",
+    "score": "9.05",
+    "year": 2026,
+    "character": "Subaru Natsuki",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/15/315153.jpg",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Suspense",
+      "Isekai",
+      "Psychological",
+      "Time Travel"
+    ],
+    "studio": "White Fox"
+  },
+  {
+    "malId": 11061,
+    "title": "Hunter x Hunter (2011)",
+    "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011",
+    "poster": "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg",
+    "score": "9.03",
+    "year": 2011,
+    "character": "Killua Zoldyck",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/327920.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Shounen"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 820,
+    "title": "Ginga Eiyuu Densetsu",
+    "url": "https://myanimelist.net/anime/820/Ginga_Eiyuu_Densetsu",
+    "poster": "https://cdn.myanimelist.net/images/anime/1976/142016l.jpg",
+    "score": "9.02",
+    "year": 1988,
+    "character": "Wen-li Yang",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/342236.jpg",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Adult Cast",
+      "Military",
+      "Space"
+    ],
+    "studio": "K-Factory"
+  },
+  {
+    "malId": 61469,
+    "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
+    "url": "https://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken",
+    "poster": "https://cdn.myanimelist.net/images/anime/1065/158884l.jpg",
+    "score": "9.02",
+    "year": 2026,
+    "character": "Gyro Zeppeli",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/13/311885.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Mystery",
+      "Supernatural",
+      "Historical",
+      "Racing",
+      "Seinen",
+      "Shounen"
+    ],
+    "studio": "David Production"
+  },
+  {
+    "malId": 60022,
+    "title": "One Piece Fan Letter",
+    "url": "https://myanimelist.net/anime/60022/One_Piece_Fan_Letter",
+    "poster": "https://cdn.myanimelist.net/images/anime/1455/146229l.jpg",
+    "score": "8.99",
+    "year": 2024,
+    "character": "Girl",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/3/565501.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Shounen"
+    ],
+    "studio": "Toei Animation"
+  },
+  {
+    "malId": 41467,
+    "title": "Bleach: Sennen Kessen-hen",
+    "url": "https://myanimelist.net/anime/41467/Bleach__Sennen_Kessen-hen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1908/135431l.jpg",
+    "score": "8.97",
+    "year": 2022,
+    "character": "Ichigo Kurosaki",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/3/512788.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural",
+      "Shounen"
+    ],
+    "studio": "Studio Pierrot"
+  },
+  {
+    "malId": 43608,
+    "title": "Kaguya-sama wa Kokurasetai: Ultra Romantic",
+    "url": "https://myanimelist.net/anime/43608/Kaguya-sama_wa_Kokurasetai__Ultra_Romantic",
+    "poster": "https://cdn.myanimelist.net/images/anime/1160/122627l.jpg",
+    "score": "8.94",
+    "year": 2022,
+    "character": "Kaguya Shinomiya",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/504723.jpg",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "School",
+      "Seinen"
+    ],
+    "studio": "A-1 Pictures"
+  },
+  {
+    "malId": 4181,
+    "title": "Clannad: After Story",
+    "url": "https://myanimelist.net/anime/4181/Clannad__After_Story",
+    "poster": "https://cdn.myanimelist.net/images/anime/1299/110774l.jpg",
+    "score": "8.93",
+    "year": 2008,
+    "character": "Tomoya Okazaki",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/508343.jpg",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "studio": "Kyoto Animation"
+  },
+  {
+    "malId": 28851,
+    "title": "Koe no Katachi",
+    "url": "https://myanimelist.net/anime/28851/Koe_no_Katachi",
+    "poster": "https://cdn.myanimelist.net/images/anime/1122/96435l.jpg",
+    "score": "8.93",
+    "year": 2016,
+    "character": "Shouko Nishimiya",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/5/302315.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama",
+      "Shounen"
+    ],
+    "studio": "Kyoto Animation"
+  },
+  {
+    "malId": 2904,
+    "title": "Code Geass: Hangyaku no Lelouch R2",
+    "url": "https://myanimelist.net/anime/2904/Code_Geass__Hangyaku_no_Lelouch_R2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1088/135089l.jpg",
+    "score": "8.92",
+    "year": 2008,
+    "character": "Lelouch Lamperouge",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/406163.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama",
+      "Sci-Fi",
+      "Mecha",
+      "Military",
+      "Super Power"
+    ],
+    "studio": "Sunrise"
+  },
+  {
+    "malId": 42938,
+    "title": "Fruits Basket: The Final",
+    "url": "https://myanimelist.net/anime/42938/Fruits_Basket__The_Final",
+    "poster": "https://cdn.myanimelist.net/images/anime/1085/114792l.jpg",
+    "score": "8.92",
+    "year": 2021,
+    "character": "Kyou Souma",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/413334.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Supernatural",
+      "Shoujo"
+    ],
+    "studio": "TMS Entertainment"
+  },
+  {
+    "malId": 58514,
+    "title": "Kusuriya no Hitorigoto 2nd Season",
+    "url": "https://myanimelist.net/anime/58514/Kusuriya_no_Hitorigoto_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg",
+    "score": "8.90",
+    "year": 2025,
+    "character": "Maomao",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/371204.jpg",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Historical",
+      "Medical"
+    ],
+    "studio": "OLM"
+  },
+  {
+    "malId": 19,
+    "title": "Monster",
+    "url": "https://myanimelist.net/anime/19/Monster",
+    "poster": "https://cdn.myanimelist.net/images/anime/10/18793l.jpg",
+    "score": "8.90",
+    "year": 2004,
+    "character": "Johan Liebert",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/4/316522.jpg",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Suspense",
+      "Adult Cast",
+      "Psychological",
+      "Seinen"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 35180,
+    "title": "3-gatsu no Lion 2nd Season",
+    "url": "https://myanimelist.net/anime/35180/3-gatsu_no_Lion_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/3/88469l.jpg",
+    "score": "8.89",
+    "year": 2017,
+    "character": "Rei Kiriyama",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/14/320199.jpg",
+    "genres": [
+      "Drama",
+      "Strategy Game",
+      "Seinen"
+    ],
+    "studio": "Shaft"
+  },
+  {
+    "malId": 61967,
+    "title": "Black Clover 2nd Season",
+    "url": "https://myanimelist.net/anime/61967/Black_Clover_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1857/160133l.jpg",
+    "score": "8.89",
+    "year": 2026,
+    "character": "Asta",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/312836.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Shounen"
+    ],
+    "studio": "Studio Pierrot"
+  },
+  {
+    "malId": 35247,
+    "title": "Owarimonogatari 2nd Season",
+    "url": "https://myanimelist.net/anime/35247/Owarimonogatari_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/6/87322l.jpg",
+    "score": "8.86",
+    "year": 2017,
+    "character": "Hitagi Senjougahara",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/287902.jpg",
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Supernatural",
+      "Vampire"
+    ],
+    "studio": "Shaft"
+  },
+  {
+    "malId": 40682,
+    "title": "Kingdom 3rd Season",
+    "url": "https://myanimelist.net/anime/40682/Kingdom_3rd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1443/111830l.jpg",
+    "score": "8.85",
+    "year": 2020,
+    "character": "Xin Li",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/241101.jpg",
+    "genres": [
+      "Action",
+      "Historical",
+      "Military",
+      "Seinen"
+    ],
+    "studio": "Studio Pierrot"
+  },
+  {
+    "malId": 2921,
+    "title": "Ashita no Joe 2",
+    "url": "https://myanimelist.net/anime/2921/Ashita_no_Joe_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/3/45028l.jpg",
+    "score": "8.83",
+    "year": 1980,
+    "character": "Joe Yabuki",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/9/328207.jpg",
+    "genres": [
+      "Drama",
+      "Sports",
+      "Combat Sports",
+      "Shounen"
+    ],
+    "studio": "Tokyo Movie Shinsha"
+  },
+  {
+    "malId": 49387,
+    "title": "Vinland Saga Season 2",
+    "url": "https://myanimelist.net/anime/49387/Vinland_Saga_Season_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1170/124312l.jpg",
+    "score": "8.83",
+    "year": 2023,
+    "character": "Thorfinn",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/9/309871.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Gore",
+      "Historical",
+      "Seinen"
+    ],
+    "studio": "MAPPA"
+  },
+  {
+    "malId": 32281,
+    "title": "Kimi no Na wa.",
+    "url": "https://myanimelist.net/anime/32281/Kimi_no_Na_wa",
+    "poster": "https://cdn.myanimelist.net/images/anime/5/87048l.jpg",
+    "score": "8.82",
+    "year": 2016,
+    "character": "Mitsuha Miyamizu",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/5/336342.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama"
+    ],
+    "studio": "CoMix Wave Films"
+  },
+  {
+    "malId": 37987,
+    "title": "Violet Evergarden Movie",
+    "url": "https://myanimelist.net/anime/37987/Violet_Evergarden_Movie",
+    "poster": "https://cdn.myanimelist.net/images/anime/1825/110716l.jpg",
+    "score": "8.82",
+    "year": 2020,
+    "character": "Violet Evergarden",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/9/345616.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama"
+    ],
+    "studio": "Kyoto Animation"
+  },
+  {
+    "malId": 263,
+    "title": "Hajime no Ippo",
+    "url": "https://myanimelist.net/anime/263/Hajime_no_Ippo",
+    "poster": "https://cdn.myanimelist.net/images/anime/4/86334l.jpg",
+    "score": "8.78",
+    "year": 2000,
+    "character": "Ippo Makunouchi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/74142.jpg",
+    "genres": [
+      "Sports",
+      "Combat Sports",
+      "Shounen"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 31758,
+    "title": "Kizumonogatari III: Reiketsu-hen",
+    "url": "https://myanimelist.net/anime/31758/Kizumonogatari_III__Reiketsu-hen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1084/112813l.jpg",
+    "score": "8.78",
+    "year": 2017,
+    "character": "Shinobu Oshino",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/234167.jpg",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Supernatural",
+      "Vampire"
+    ],
+    "studio": "Shaft"
+  },
+  {
+    "malId": 37510,
+    "title": "Mob Psycho 100 II",
+    "url": "https://myanimelist.net/anime/37510/Mob_Psycho_100_II",
+    "poster": "https://cdn.myanimelist.net/images/anime/1918/96303l.jpg",
+    "score": "8.78",
+    "year": 2019,
+    "character": "Arataka Reigen",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/308364.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Supernatural"
+    ],
+    "studio": "Bones"
+  },
+  {
+    "malId": 32935,
+    "title": "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou",
+    "url": "https://myanimelist.net/anime/32935/Haikyuu_Karasuno_Koukou_vs_Shiratorizawa_Gakuen_Koukou",
+    "poster": "https://cdn.myanimelist.net/images/anime/7/81992l.jpg",
+    "score": "8.77",
+    "year": 2016,
+    "character": "Shouyou Hinata",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/243919.jpg",
+    "genres": [
+      "Sports",
+      "School",
+      "Team Sports",
+      "Shounen"
+    ],
+    "studio": "Production I.G"
+  },
+  {
+    "malId": 199,
+    "title": "Sen to Chihiro no Kamikakushi",
+    "url": "https://myanimelist.net/anime/199/Sen_to_Chihiro_no_Kamikakushi",
+    "poster": "https://cdn.myanimelist.net/images/anime/6/79597l.jpg",
+    "score": "8.77",
+    "year": 2001,
+    "character": "Haku",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/480331.jpg",
+    "genres": [
+      "Adventure",
+      "Award Winning",
+      "Fantasy",
+      "Mythology"
+    ],
+    "studio": "Studio Ghibli"
+  },
+  {
+    "malId": 1,
+    "title": "Cowboy Bebop",
+    "url": "https://myanimelist.net/anime/1/Cowboy_Bebop",
+    "poster": "https://cdn.myanimelist.net/images/anime/4/19644l.jpg",
+    "score": "8.75",
+    "year": 1998,
+    "character": "Spike Spiegel",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/516853.jpg",
+    "genres": [
+      "Action",
+      "Award Winning",
+      "Sci-Fi",
+      "Adult Cast",
+      "Space"
+    ],
+    "studio": "Sunrise"
+  },
+  {
+    "malId": 48569,
+    "title": "86 Part 2",
+    "url": "https://myanimelist.net/anime/48569/86_Part_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1321/117508l.jpg",
+    "score": "8.73",
+    "year": 2021,
+    "character": "Vladilena Milizé",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/15/428175.jpg",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Mecha",
+      "Military"
+    ],
+    "studio": "A-1 Pictures"
+  },
+  {
+    "malId": 39894,
+    "title": "Hibike! Euphonium 3",
+    "url": "https://myanimelist.net/anime/39894/Hibike_Euphonium_3",
+    "poster": "https://cdn.myanimelist.net/images/anime/1216/142086l.jpg",
+    "score": "8.73",
+    "year": 2024,
+    "character": "Kumiko Oumae",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/3/279997.jpg",
+    "genres": [
+      "Drama",
+      "Music",
+      "Performing Arts",
+      "School"
+    ],
+    "studio": "Kyoto Animation"
+  },
+  {
+    "malId": 60489,
+    "title": "Takopii no Genzai",
+    "url": "https://myanimelist.net/anime/60489/Takopii_no_Genzai",
+    "poster": "https://cdn.myanimelist.net/images/anime/1182/149879l.jpg",
+    "score": "8.73",
+    "year": 2025,
+    "character": "Takopii",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/7/573207.jpg",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Psychological",
+      "Time Travel",
+      "Shounen"
+    ],
+    "studio": "Enishiya"
+  },
+  {
+    "malId": 47917,
+    "title": "Bocchi the Rock!",
+    "url": "https://myanimelist.net/anime/47917/Bocchi_the_Rock",
+    "poster": "https://cdn.myanimelist.net/images/anime/1448/127956l.jpg",
+    "score": "8.72",
+    "year": 2022,
+    "character": "Hitori Gotou",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/4/509913.jpg",
+    "genres": [
+      "Comedy",
+      "CGDCT",
+      "Music"
+    ],
+    "studio": "CloverWorks"
+  },
+  {
+    "malId": 52215,
+    "title": "Chi. Chikyuu no Undou ni Tsuite",
+    "url": "https://myanimelist.net/anime/52215/Chi_Chikyuu_no_Undou_ni_Tsuite",
+    "poster": "https://cdn.myanimelist.net/images/anime/1749/145922l.jpg",
+    "score": "8.72",
+    "year": 2024,
+    "character": "Rafal",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/10/564208.jpg",
+    "genres": [
+      "Drama",
+      "Historical",
+      "Seinen"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 60568,
+    "title": "Jiyi Guanli Ju (2026)",
+    "url": "https://myanimelist.net/anime/60568/Jiyi_Guanli_Ju_2026",
+    "poster": "https://cdn.myanimelist.net/images/anime/1288/147047l.jpg",
+    "score": "8.72",
+    "year": 2026,
+    "character": "Chao Guan",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/645768.jpg",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Psychological",
+      "Super Power"
+    ],
+    "studio": "Flint Sugar"
+  },
+  {
+    "malId": 24701,
+    "title": "Mushishi Zoku Shou 2nd Season",
+    "url": "https://myanimelist.net/anime/24701/Mushishi_Zoku_Shou_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/9/68095l.jpg",
+    "score": "8.72",
+    "year": 2014,
+    "character": "Ginko",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/14/303453.jpg",
+    "genres": [
+      "Adventure",
+      "Mystery",
+      "Slice of Life",
+      "Supernatural",
+      "Adult Cast",
+      "Historical",
+      "Iyashikei",
+      "Seinen"
+    ],
+    "studio": "Artland"
+  },
+  {
+    "malId": 21,
+    "title": "One Piece",
+    "url": "https://myanimelist.net/anime/21/One_Piece",
+    "poster": "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg",
+    "score": "8.72",
+    "year": 1999,
+    "character": "Luffy Monkey D.",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/9/310307.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Shounen"
+    ],
+    "studio": "Toei Animation"
+  },
+  {
+    "malId": 60098,
+    "title": "Boku no Hero Academia: Final Season",
+    "url": "https://myanimelist.net/anime/60098/Boku_no_Hero_Academia__Final_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1959/151055l.jpg",
+    "score": "8.70",
+    "year": 2025,
+    "character": "Izuku Midoriya",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/7/299404.jpg",
+    "genres": [
+      "Action",
+      "School",
+      "Super Power",
+      "Shounen"
+    ],
+    "studio": "Bones Film"
+  },
+  {
+    "malId": 58788,
+    "title": "Ikoku Nikki",
+    "url": "https://myanimelist.net/anime/58788/Ikoku_Nikki",
+    "poster": "https://cdn.myanimelist.net/images/anime/1791/154233l.jpg",
+    "score": "8.70",
+    "year": 2026,
+    "character": "Makio Koudai",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/604244.jpg",
+    "genres": [
+      "Drama",
+      "Josei"
+    ],
+    "studio": "Shuka"
+  },
+  {
+    "malId": 45649,
+    "title": "The First Slam Dunk",
+    "url": "https://myanimelist.net/anime/45649/The_First_Slam_Dunk",
+    "poster": "https://cdn.myanimelist.net/images/anime/1745/129284l.jpg",
+    "score": "8.70",
+    "year": 2022,
+    "character": "Hanamichi Sakuragi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/7/314546.jpg",
+    "genres": [
+      "Award Winning",
+      "Sports",
+      "School",
+      "Team Sports",
+      "Shounen"
+    ],
+    "studio": "Toei Animation"
+  },
+  {
+    "malId": 44,
+    "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen",
+    "url": "https://myanimelist.net/anime/44/Rurouni_Kenshin__Meiji_Kenkaku_Romantan_-_Tsuioku-hen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1656/137618l.jpg",
+    "score": "8.69",
+    "year": 1999,
+    "character": "Kenshin Himura",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/73810.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance",
+      "Adult Cast",
+      "Historical",
+      "Samurai",
+      "Shounen"
+    ],
+    "studio": "Studio Deen"
+  },
+  {
+    "malId": 44074,
+    "title": "Shiguang Dailiren",
+    "url": "https://myanimelist.net/anime/44074/Shiguang_Dailiren",
+    "poster": "https://cdn.myanimelist.net/images/anime/1135/114867l.jpg",
+    "score": "8.69",
+    "year": 2021,
+    "character": "Xiaoshi Cheng",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/3/642853.jpg",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Suspense",
+      "Adult Cast",
+      "Super Power",
+      "Time Travel"
+    ],
+    "studio": "LAN Studio"
+  },
+  {
+    "malId": 33095,
+    "title": "Shouwa Genroku Rakugo Shinjuu: Sukeroku Futatabi-hen",
+    "url": "https://myanimelist.net/anime/33095/Shouwa_Genroku_Rakugo_Shinjuu__Sukeroku_Futatabi-hen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1493/124765l.jpg",
+    "score": "8.69",
+    "year": 2017,
+    "character": "Yakumo Yuurakutei",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/348746.jpg",
+    "genres": [
+      "Drama",
+      "Adult Cast",
+      "Historical",
+      "Love Polygon",
+      "Performing Arts",
+      "Josei"
+    ],
+    "studio": "Studio Deen"
+  },
+  {
+    "malId": 245,
+    "title": "Great Teacher Onizuka",
+    "url": "https://myanimelist.net/anime/245/Great_Teacher_Onizuka",
+    "poster": "https://cdn.myanimelist.net/images/anime/13/11460l.jpg",
+    "score": "8.68",
+    "year": 1999,
+    "character": "Eikichi Onizuka",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/241475.jpg",
+    "genres": [
+      "Comedy",
+      "Delinquents",
+      "School",
+      "Workplace",
+      "Shounen"
+    ],
+    "studio": "Studio Pierrot"
+  },
+  {
+    "malId": 62276,
+    "title": "Guimi Zhi Zhu Specials",
+    "url": "https://myanimelist.net/anime/62276/Guimi_Zhi_Zhu_Specials",
+    "poster": "https://cdn.myanimelist.net/images/anime/1211/157100l.jpg",
+    "score": "8.68",
+    "year": 2026,
+    "character": "Klein Moretti",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/636255.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Mystery",
+      "Suspense",
+      "Adult Cast",
+      "Isekai"
+    ],
+    "studio": "B.CMAY PICTURES"
+  },
+  {
+    "malId": 51009,
+    "title": "Jujutsu Kaisen 2nd Season",
+    "url": "https://myanimelist.net/anime/51009/Jujutsu_Kaisen_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1792/138022l.jpg",
+    "score": "8.68",
+    "year": 2023,
+    "character": "Satoru Gojou",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/15/422168.jpg",
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Gore",
+      "School",
+      "Shounen"
+    ],
+    "studio": "MAPPA"
+  },
+  {
+    "malId": 47778,
+    "title": "Kimetsu no Yaiba: Yuukaku-hen",
+    "url": "https://myanimelist.net/anime/47778/Kimetsu_no_Yaiba__Yuukaku-hen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1908/120036l.jpg",
+    "score": "8.68",
+    "year": 2021,
+    "character": "Tanjirou Kamado",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/386735.jpg",
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Historical",
+      "Shounen"
+    ],
+    "studio": "ufotable"
+  },
+  {
+    "malId": 431,
+    "title": "Howl no Ugoku Shiro",
+    "url": "https://myanimelist.net/anime/431/Howl_no_Ugoku_Shiro",
+    "poster": "https://cdn.myanimelist.net/images/anime/1470/138723l.jpg",
+    "score": "8.67",
+    "year": 2004,
+    "character": "Howl",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/4/83512.jpg",
+    "genres": [
+      "Adventure",
+      "Award Winning",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "studio": "Studio Ghibli"
+  },
+  {
+    "malId": 164,
+    "title": "Mononoke Hime",
+    "url": "https://myanimelist.net/anime/164/Mononoke_Hime",
+    "poster": "https://cdn.myanimelist.net/images/anime/1355/147277l.jpg",
+    "score": "8.67",
+    "year": 1997,
+    "character": "San",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/10/198811.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Award Winning",
+      "Fantasy"
+    ],
+    "studio": "Studio Ghibli"
+  },
+  {
+    "malId": 61930,
+    "title": "Uma Musume: Cinderella Gray Part 2",
+    "url": "https://myanimelist.net/anime/61930/Uma_Musume__Cinderella_Gray_Part_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1120/152280l.jpg",
+    "score": "8.67",
+    "year": 2025,
+    "character": "Oguri Cap",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/13/613451.jpg",
+    "genres": [
+      "Drama",
+      "Sports",
+      "Anthropomorphic",
+      "Racing",
+      "School",
+      "Seinen"
+    ],
+    "studio": "CygamesPictures"
+  },
+  {
+    "malId": 60058,
+    "title": "[Oshi no Ko] 3rd Season",
+    "url": "https://myanimelist.net/anime/60058/Oshi_no_Ko_3rd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1979/153329l.jpg",
+    "score": "8.67",
+    "year": 2026,
+    "character": "Kana Arima",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/503733.jpg",
+    "genres": [
+      "Drama",
+      "Reincarnation",
+      "Showbiz",
+      "Seinen"
+    ],
+    "studio": "Doga Kobo"
+  },
+  {
+    "malId": 55690,
+    "title": "Boku no Kokoro no Yabai Yatsu 2nd Season",
+    "url": "https://myanimelist.net/anime/55690/Boku_no_Kokoro_no_Yabai_Yatsu_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1643/138581l.jpg",
+    "score": "8.66",
+    "year": 2024,
+    "character": "Anna Yamada",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/12/485465.jpg",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "School",
+      "Shounen"
+    ],
+    "studio": "Shin-Ei Animation"
+  },
+  {
+    "malId": 61952,
+    "title": "Luo Xiaohei Zhanji 2",
+    "url": "https://myanimelist.net/anime/61952/Luo_Xiaohei_Zhanji_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1288/151853l.jpg",
+    "score": "8.66",
+    "year": 2025,
+    "character": "Wuxian",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/12/440789.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "studio": "HMCH"
+  },
+  {
+    "malId": 59193,
+    "title": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+    "url": "https://myanimelist.net/anime/59193/Mushoku_Tensei_III__Isekai_Ittara_Honki_Dasu",
+    "poster": "https://cdn.myanimelist.net/images/anime/1527/158340l.jpg",
+    "score": "8.65",
+    "year": 2026,
+    "character": "Rudeus Greyrat",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/423667.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Isekai",
+      "Reincarnation",
+      "School"
+    ],
+    "studio": "Studio Bind"
+  },
+  {
+    "malId": 2001,
+    "title": "Tengen Toppa Gurren Lagann",
+    "url": "https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann",
+    "poster": "https://cdn.myanimelist.net/images/anime/4/5123l.jpg",
+    "score": "8.65",
+    "year": 2007,
+    "character": "Kamina",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/7/83946.jpg",
+    "genres": [
+      "Adventure",
+      "Award Winning",
+      "Sci-Fi",
+      "Mecha"
+    ],
+    "studio": "Gainax"
+  },
+  {
+    "malId": 53447,
+    "title": "Tu Bian Yingxiong X",
+    "url": "https://myanimelist.net/anime/53447/Tu_Bian_Yingxiong_X",
+    "poster": "https://cdn.myanimelist.net/images/anime/1492/150628l.jpg",
+    "score": "8.65",
+    "year": 2025,
+    "character": "X",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/14/627309.jpg",
+    "genres": [
+      "Action",
+      "Super Power"
+    ],
+    "studio": "Pb Animation"
+  },
+  {
+    "malId": 23273,
+    "title": "Shigatsu wa Kimi no Uso",
+    "url": "https://myanimelist.net/anime/23273/Shigatsu_wa_Kimi_no_Uso",
+    "poster": "https://cdn.myanimelist.net/images/anime/1405/143284l.jpg",
+    "score": "8.64",
+    "year": 2014,
+    "character": "Kaori Miyazono",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/14/269375.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Love Polygon",
+      "Music",
+      "Performing Arts",
+      "School",
+      "Shounen"
+    ],
+    "studio": "A-1 Pictures"
+  },
+  {
+    "malId": 50250,
+    "title": "Chiikawa",
+    "url": "https://myanimelist.net/anime/50250/Chiikawa",
+    "poster": "https://cdn.myanimelist.net/images/anime/1783/121944l.jpg",
+    "score": "8.63",
+    "year": 2022,
+    "character": "Usagi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/482686.jpg",
+    "genres": [
+      "Slice of Life"
+    ],
+    "studio": "Doga Kobo"
+  },
+  {
+    "malId": 42310,
+    "title": "Cyberpunk: Edgerunners",
+    "url": "https://myanimelist.net/anime/42310/Cyberpunk__Edgerunners",
+    "poster": "https://cdn.myanimelist.net/images/anime/1818/126435l.jpg",
+    "score": "8.63",
+    "year": 2022,
+    "character": "Lucy",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/486620.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Gore",
+      "Organized Crime"
+    ],
+    "studio": "Trigger"
+  },
+  {
+    "malId": 33050,
+    "title": "Fate/stay night Movie: Heaven's Feel - III. Spring Song",
+    "url": "https://myanimelist.net/anime/33050/Fate_stay_night_Movie__Heavens_Feel_-_III_Spring_Song",
+    "poster": "https://cdn.myanimelist.net/images/anime/1142/112957l.jpg",
+    "score": "8.63",
+    "year": 2020,
+    "character": "Rin Toosaka",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/270529.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Urban Fantasy"
+    ],
+    "studio": "ufotable"
+  },
+  {
+    "malId": 40434,
+    "title": "Mo Dao Zu Shi: Wanjie Pian",
+    "url": "https://myanimelist.net/anime/40434/Mo_Dao_Zu_Shi__Wanjie_Pian",
+    "poster": "https://cdn.myanimelist.net/images/anime/1634/116782l.jpg",
+    "score": "8.63",
+    "year": 2021,
+    "character": "Wuxian Wei",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/364285.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Historical",
+      "Mythology",
+      "Reincarnation"
+    ],
+    "studio": "B.CMAY PICTURES"
+  },
+  {
+    "malId": 11665,
+    "title": "Natsume Yuujinchou Shi",
+    "url": "https://myanimelist.net/anime/11665/Natsume_Yuujinchou_Shi",
+    "poster": "https://cdn.myanimelist.net/images/anime/3/37449l.jpg",
+    "score": "8.63",
+    "year": 2012,
+    "character": "Takashi Natsume",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/590699.jpg",
+    "genres": [
+      "Slice of Life",
+      "Supernatural",
+      "Iyashikei",
+      "Mythology",
+      "Shoujo"
+    ],
+    "studio": "Brain's Base"
+  },
+  {
+    "malId": 22135,
+    "title": "Ping Pong the Animation",
+    "url": "https://myanimelist.net/anime/22135/Ping_Pong_the_Animation",
+    "poster": "https://cdn.myanimelist.net/images/anime/1586/146565l.jpg",
+    "score": "8.63",
+    "year": 2014,
+    "character": "Yutaka Hoshino",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/10/266673.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama",
+      "Sports",
+      "Seinen"
+    ],
+    "studio": "Tatsunoko Production"
+  },
+  {
+    "malId": 50399,
+    "title": "Tian Guan Cifu Er",
+    "url": "https://myanimelist.net/anime/50399/Tian_Guan_Cifu_Er",
+    "poster": "https://cdn.myanimelist.net/images/anime/1203/139210l.jpg",
+    "score": "8.63",
+    "year": 2023,
+    "character": "Cheng Hua",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/13/631577.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Historical",
+      "Mythology"
+    ],
+    "studio": "Red Dog Culture House"
+  },
+  {
+    "malId": 57647,
+    "title": "Uma Musume: Pretty Derby - Shin Jidai no Tobira",
+    "url": "https://myanimelist.net/anime/57647/Uma_Musume__Pretty_Derby_-_Shin_Jidai_no_Tobira",
+    "poster": "https://cdn.myanimelist.net/images/anime/1427/142210l.jpg",
+    "score": "8.63",
+    "year": 2024,
+    "character": "Agnes Tachyon",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/574411.jpg",
+    "genres": [
+      "Sports",
+      "Anthropomorphic",
+      "Racing",
+      "School"
+    ],
+    "studio": "CygamesPictures"
+  },
+  {
+    "malId": 1535,
+    "title": "Death Note",
+    "url": "https://myanimelist.net/anime/1535/Death_Note",
+    "poster": "https://cdn.myanimelist.net/images/anime/1079/138100l.jpg",
+    "score": "8.62",
+    "year": 2006,
+    "character": "L Lawliet",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/10/249647.jpg",
+    "genres": [
+      "Supernatural",
+      "Suspense",
+      "Psychological",
+      "Shounen"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 34599,
+    "title": "Made in Abyss",
+    "url": "https://myanimelist.net/anime/34599/Made_in_Abyss",
+    "poster": "https://cdn.myanimelist.net/images/anime/6/86733l.jpg",
+    "score": "8.62",
+    "year": 2017,
+    "character": "Reg",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/4/326001.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Sci-Fi",
+      "Gore"
+    ],
+    "studio": "Kinema Citrus"
+  },
+  {
+    "malId": 46102,
+    "title": "Odd Taxi",
+    "url": "https://myanimelist.net/anime/46102/Odd_Taxi",
+    "poster": "https://cdn.myanimelist.net/images/anime/1981/113348l.jpg",
+    "score": "8.62",
+    "year": 2021,
+    "character": "Hiroshi Odokawa",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/7/429765.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama",
+      "Mystery",
+      "Suspense",
+      "Adult Cast",
+      "Anthropomorphic",
+      "Organized Crime"
+    ],
+    "studio": "OLM"
+  },
+  {
+    "malId": 33,
+    "title": "Kenpuu Denki Berserk",
+    "url": "https://myanimelist.net/anime/33/Kenpuu_Denki_Berserk",
+    "poster": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg",
+    "score": "8.61",
+    "year": 1997,
+    "character": "Guts",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/13/284125.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Gore",
+      "Military",
+      "Psychological",
+      "Seinen"
+    ],
+    "studio": "OLM"
+  },
+  {
+    "malId": 58125,
+    "title": "Look Back",
+    "url": "https://myanimelist.net/anime/58125/Look_Back",
+    "poster": "https://cdn.myanimelist.net/images/anime/1716/142633l.jpg",
+    "score": "8.60",
+    "year": 2024,
+    "character": "Kyoumoto",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/10/449880.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama",
+      "Otaku Culture",
+      "Shounen"
+    ],
+    "studio": "Studio DURIAN"
+  },
+  {
+    "malId": 7311,
+    "title": "Suzumiya Haruhi no Shoushitsu",
+    "url": "https://myanimelist.net/anime/7311/Suzumiya_Haruhi_no_Shoushitsu",
+    "poster": "https://cdn.myanimelist.net/images/anime/1248/112352l.jpg",
+    "score": "8.60",
+    "year": 2010,
+    "character": "Kyon",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/13/75369.jpg",
+    "genres": [
+      "Award Winning",
+      "Mystery",
+      "Sci-Fi",
+      "Supernatural",
+      "School"
+    ],
+    "studio": "Kyoto Animation"
+  },
+  {
+    "malId": 54898,
+    "title": "Bungou Stray Dogs 5th Season",
+    "url": "https://myanimelist.net/anime/54898/Bungou_Stray_Dogs_5th_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1161/136691l.jpg",
+    "score": "8.59",
+    "year": 2023,
+    "character": "Osamu Dazai",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/302824.jpg",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Adult Cast",
+      "Detective",
+      "Organized Crime",
+      "Super Power",
+      "Vampire",
+      "Seinen"
+    ],
+    "studio": "Bones"
+  },
+  {
+    "malId": 38329,
+    "title": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+    "url": "https://myanimelist.net/anime/38329/Seishun_Buta_Yarou_wa_Yumemiru_Shoujo_no_Yume_wo_Minai",
+    "poster": "https://cdn.myanimelist.net/images/anime/1613/102179l.jpg",
+    "score": "8.59",
+    "year": 2019,
+    "character": "Mai Sakurajima",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/366639.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Supernatural",
+      "School"
+    ],
+    "studio": "CloverWorks"
+  },
+  {
+    "malId": 52701,
+    "title": "Dungeon Meshi",
+    "url": "https://myanimelist.net/anime/52701/Dungeon_Meshi",
+    "poster": "https://cdn.myanimelist.net/images/anime/1711/142478l.jpg",
+    "score": "8.58",
+    "year": 2024,
+    "character": "Marcille Donato",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/12/512503.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Gourmet",
+      "Seinen"
+    ],
+    "studio": "Trigger"
+  },
+  {
+    "malId": 37991,
+    "title": "JoJo no Kimyou na Bouken Part 5: Ougon no Kaze",
+    "url": "https://myanimelist.net/anime/37991/JoJo_no_Kimyou_na_Bouken_Part_5__Ougon_no_Kaze",
+    "poster": "https://cdn.myanimelist.net/images/anime/1882/94989l.jpg",
+    "score": "8.58",
+    "year": 2018,
+    "character": "Giorno Giovanna",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/571466.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Organized Crime",
+      "Super Power",
+      "Shounen"
+    ],
+    "studio": "David Production"
+  },
+  {
+    "malId": 877,
+    "title": "Nana",
+    "url": "https://myanimelist.net/anime/877/Nana",
+    "poster": "https://cdn.myanimelist.net/images/anime/2/11232l.jpg",
+    "score": "8.58",
+    "year": 2006,
+    "character": "Nana Oosaki",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/7/28355.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Adult Cast",
+      "Love Polygon",
+      "Music",
+      "Shoujo"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 3786,
+    "title": "Shin Evangelion Movie:||",
+    "url": "https://myanimelist.net/anime/3786/Shin_Evangelion_Movie_||",
+    "poster": "https://cdn.myanimelist.net/images/anime/1422/113533l.jpg",
+    "score": "8.58",
+    "year": 2021,
+    "character": "Asuka Langley Souryuu",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/12/79465.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama",
+      "Sci-Fi",
+      "Suspense",
+      "Mecha",
+      "Psychological"
+    ],
+    "studio": "Khara"
+  },
+  {
+    "malId": 57658,
+    "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+    "url": "https://myanimelist.net/anime/57658/Jujutsu_Kaisen__Shimetsu_Kaiyuu_-_Zenpen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1659/154920l.jpg",
+    "score": "8.57",
+    "year": 2026,
+    "character": "Yuuji Itadori",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/467646.jpg",
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Shounen"
+    ],
+    "studio": "MAPPA"
+  },
+  {
+    "malId": 12355,
+    "title": "Ookami Kodomo no Ame to Yuki",
+    "url": "https://myanimelist.net/anime/12355/Ookami_Kodomo_no_Ame_to_Yuki",
+    "poster": "https://cdn.myanimelist.net/images/anime/9/35721l.jpg",
+    "score": "8.56",
+    "year": 2012,
+    "character": "Hana",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/523753.jpg",
+    "genres": [
+      "Award Winning",
+      "Slice of Life",
+      "Supernatural",
+      "Childcare"
+    ],
+    "studio": "Studio Chizu"
+  },
+  {
+    "malId": 437,
+    "title": "Perfect Blue",
+    "url": "https://myanimelist.net/anime/437/Perfect_Blue",
+    "poster": "https://cdn.myanimelist.net/images/anime/1254/134212l.jpg",
+    "score": "8.56",
+    "year": 1998,
+    "character": "Mima Kirigoe",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/13/143613.jpg",
+    "genres": [
+      "Avant Garde",
+      "Award Winning",
+      "Drama",
+      "Horror",
+      "Suspense",
+      "Adult Cast",
+      "Psychological",
+      "Showbiz"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 578,
+    "title": "Hotaru no Haka",
+    "url": "https://myanimelist.net/anime/578/Hotaru_no_Haka",
+    "poster": "https://cdn.myanimelist.net/images/anime/1485/141208l.jpg",
+    "score": "8.55",
+    "year": 1988,
+    "character": "Setsuko",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/10/273207.jpg",
+    "genres": [
+      "Drama",
+      "Historical"
+    ],
+    "studio": "Studio Ghibli"
+  },
+  {
+    "malId": 36098,
+    "title": "Kimi no Suizou wo Tabetai",
+    "url": "https://myanimelist.net/anime/36098/Kimi_no_Suizou_wo_Tabetai",
+    "poster": "https://cdn.myanimelist.net/images/anime/1768/93291l.jpg",
+    "score": "8.55",
+    "year": 2018,
+    "character": "Sakura Yamauchi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/364192.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "School"
+    ],
+    "studio": "Studio VOLN"
+  },
+  {
+    "malId": 7785,
+    "title": "Yojouhan Shinwa Taikei",
+    "url": "https://myanimelist.net/anime/7785/Yojouhan_Shinwa_Taikei",
+    "poster": "https://cdn.myanimelist.net/images/anime/1633/123689l.jpg",
+    "score": "8.55",
+    "year": 2010,
+    "character": "Watashi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/89099.jpg",
+    "genres": [
+      "Award Winning",
+      "Comedy",
+      "Mystery",
+      "Romance",
+      "Suspense",
+      "Adult Cast",
+      "Psychological",
+      "Time Travel"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 51039,
+    "title": "Doupo Cangqiong: Nian Fan",
+    "url": "https://myanimelist.net/anime/51039/Doupo_Cangqiong__Nian_Fan",
+    "poster": "https://cdn.myanimelist.net/images/anime/1419/126374l.jpg",
+    "score": "8.53",
+    "year": 2022,
+    "character": "Yan Xiao",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/613870.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Historical",
+      "Martial Arts"
+    ],
+    "studio": "Motion Magic"
+  },
+  {
+    "malId": 11741,
+    "title": "Fate/Zero 2nd Season",
+    "url": "https://myanimelist.net/anime/11741/Fate_Zero_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1522/117645l.jpg",
+    "score": "8.53",
+    "year": 2012,
+    "character": "Saber",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/6/275276.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Urban Fantasy"
+    ],
+    "studio": "ufotable"
+  },
+  {
+    "malId": 63375,
+    "title": "Nippon Sangoku",
+    "url": "https://myanimelist.net/anime/63375/Nippon_Sangoku",
+    "poster": "https://cdn.myanimelist.net/images/anime/1623/156387l.jpg",
+    "score": "8.52",
+    "year": 2026,
+    "character": "Aoteru Misumi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/620625.jpg",
+    "genres": [
+      "Drama",
+      "Military"
+    ],
+    "studio": "Studio Kafka"
+  },
+  {
+    "malId": 205,
+    "title": "Samurai Champloo",
+    "url": "https://myanimelist.net/anime/205/Samurai_Champloo",
+    "poster": "https://cdn.myanimelist.net/images/anime/1370/135212l.jpg",
+    "score": "8.52",
+    "year": 2004,
+    "character": "Mugen",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/5/51569.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Historical",
+      "Samurai"
+    ],
+    "studio": "Manglobe"
+  },
+  {
+    "malId": 40664,
+    "title": "Shoujo☆Kageki Revue Starlight Movie",
+    "url": "https://myanimelist.net/anime/40664/Shoujo☆Kageki_Revue_Starlight_Movie",
+    "poster": "https://cdn.myanimelist.net/images/anime/1378/119190l.jpg",
+    "score": "8.52",
+    "year": 2021,
+    "character": "Nana Daiba",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/14/331767.jpg",
+    "genres": [
+      "Drama",
+      "Music",
+      "Performing Arts",
+      "School"
+    ],
+    "studio": "Kinema Citrus"
+  },
+  {
+    "malId": 12365,
+    "title": "Bakuman. 3rd Season",
+    "url": "https://myanimelist.net/anime/12365/Bakuman_3rd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/6/41845l.jpg",
+    "score": "8.51",
+    "year": 2012,
+    "character": "Moritaka Mashiro",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/14/133311.jpg",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Otaku Culture",
+      "Shounen"
+    ],
+    "studio": "J.C.Staff"
+  },
+  {
+    "malId": 60557,
+    "title": "Fanren Xiu Xian Zhuan 4th Season",
+    "url": "https://myanimelist.net/anime/60557/Fanren_Xiu_Xian_Zhuan_4th_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1421/153427l.jpg",
+    "score": "8.51",
+    "year": 2025,
+    "character": "Li Han",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/11/635757.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Historical",
+      "Martial Arts"
+    ],
+    "studio": "Original Force"
+  },
+  {
+    "malId": 801,
+    "title": "Koukaku Kidoutai: Stand Alone Complex 2nd GIG",
+    "url": "https://myanimelist.net/anime/801/Koukaku_Kidoutai__Stand_Alone_Complex_2nd_GIG",
+    "poster": "https://cdn.myanimelist.net/images/anime/1646/135390l.jpg",
+    "score": "8.51",
+    "year": 2004,
+    "character": "Motoko Kusanagi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/314931.jpg",
+    "genres": [
+      "Mystery",
+      "Sci-Fi",
+      "Adult Cast",
+      "Detective",
+      "Mecha",
+      "Military",
+      "Seinen"
+    ],
+    "studio": "Production I.G"
+  },
+  {
+    "malId": 11981,
+    "title": "Mahou Shoujo Madoka☆Magica Movie 3: Hangyaku no Monogatari",
+    "url": "https://myanimelist.net/anime/11981/Mahou_Shoujo_Madoka☆Magica_Movie_3__Hangyaku_no_Monogatari",
+    "poster": "https://cdn.myanimelist.net/images/anime/5/54231l.jpg",
+    "score": "8.51",
+    "year": 2013,
+    "character": "Homura Akemi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/16/526748.jpg",
+    "genres": [
+      "Award Winning",
+      "Drama",
+      "Suspense",
+      "Mahou Shoujo",
+      "Psychological"
+    ],
+    "studio": "Shaft"
+  },
+  {
+    "malId": 63832,
+    "title": "Seihantai na Kimi to Boku 2nd Season",
+    "url": "https://myanimelist.net/anime/63832/Seihantai_na_Kimi_to_Boku_2nd_Season",
+    "poster": "https://cdn.myanimelist.net/images/anime/1143/158409l.jpg",
+    "score": "8.51",
+    "year": 2026,
+    "character": "Shuuji Taira",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/606238.jpg",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "School",
+      "Shounen"
+    ],
+    "studio": "Lapin Track"
+  },
+  {
+    "malId": 61322,
+    "title": "Dr. Stone: Science Future Part 2",
+    "url": "https://myanimelist.net/anime/61322/Dr_Stone__Science_Future_Part_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1785/151710l.jpg",
+    "score": "8.50",
+    "year": 2025,
+    "character": "Senkuu Ishigami",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/4/478454.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Shounen"
+    ],
+    "studio": "TMS Entertainment"
+  },
+  {
+    "malId": 58222,
+    "title": "Given Movie 3: Umi e",
+    "url": "https://myanimelist.net/anime/58222/Given_Movie_3__Umi_e",
+    "poster": "https://cdn.myanimelist.net/images/anime/1663/144261l.jpg",
+    "score": "8.50",
+    "year": 2024,
+    "character": "Mafuyu Satou",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/4/390597.jpg",
+    "genres": [
+      "Boys Love",
+      "Drama",
+      "Music"
+    ],
+    "studio": "Lerche"
+  },
+  {
+    "malId": 59986,
+    "title": "Grand Blue Season 2",
+    "url": "https://myanimelist.net/anime/59986/Grand_Blue_Season_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1108/150583l.jpg",
+    "score": "8.50",
+    "year": 2025,
+    "character": "Iori Kitahara",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/5/546353.jpg",
+    "genres": [
+      "Comedy",
+      "Adult Cast",
+      "Gag Humor",
+      "Seinen"
+    ],
+    "studio": "Zero-G"
+  },
+  {
+    "malId": 4282,
+    "title": "Kara no Kyoukai Movie 5: Mujun Rasen",
+    "url": "https://myanimelist.net/anime/4282/Kara_no_Kyoukai_Movie_5__Mujun_Rasen",
+    "poster": "https://cdn.myanimelist.net/images/anime/1574/112838l.jpg",
+    "score": "8.50",
+    "year": 2008,
+    "character": "Shiki Ryougi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/8/79870.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Romance",
+      "Suspense",
+      "Urban Fantasy"
+    ],
+    "studio": "ufotable"
+  },
+  {
+    "malId": 35839,
+    "title": "Sora yori mo Tooi Basho",
+    "url": "https://myanimelist.net/anime/35839/Sora_yori_mo_Tooi_Basho",
+    "poster": "https://cdn.myanimelist.net/images/anime/6/89879l.jpg",
+    "score": "8.50",
+    "year": 2018,
+    "character": "Shirase Kobuchizawa",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/14/363064.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "CGDCT"
+    ],
+    "studio": "Madhouse"
+  },
+  {
+    "malId": 38474,
+    "title": "Yuru Camp△ Season 2",
+    "url": "https://myanimelist.net/anime/38474/Yuru_Camp△_Season_2",
+    "poster": "https://cdn.myanimelist.net/images/anime/1255/110636l.jpg",
+    "score": "8.49",
+    "year": 2021,
+    "character": "Rin Shima",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/10/358813.jpg",
+    "genres": [
+      "Slice of Life",
+      "CGDCT",
+      "Iyashikei"
+    ],
+    "studio": "C-Station"
+  },
+  {
+    "malId": 3297,
+    "title": "Aria the Origination",
+    "url": "https://myanimelist.net/anime/3297/Aria_the_Origination",
+    "poster": "https://cdn.myanimelist.net/images/anime/1431/132867l.jpg",
+    "score": "8.48",
+    "year": 2008,
+    "character": "Akari Mizunashi",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/4/322412.jpg",
+    "genres": [
+      "Sci-Fi",
+      "Slice of Life",
+      "Iyashikei",
+      "Shounen"
+    ],
+    "studio": "HAL Film Maker"
+  },
+  {
+    "malId": 58567,
+    "title": "Ore dake Level Up na Ken Season 2: Arise from the Shadow",
+    "url": "https://myanimelist.net/anime/58567/Ore_dake_Level_Up_na_Ken_Season_2__Arise_from_the_Shadow",
+    "poster": "https://cdn.myanimelist.net/images/anime/1448/147351l.jpg",
+    "score": "8.48",
+    "year": 2025,
+    "character": "Jin-woo Sung",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/2/540692.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Adult Cast",
+      "Urban Fantasy"
+    ],
+    "studio": "A-1 Pictures"
+  },
+  {
+    "malId": 40834,
+    "title": "Ousama Ranking",
+    "url": "https://myanimelist.net/anime/40834/Ousama_Ranking",
+    "poster": "https://cdn.myanimelist.net/images/anime/1347/117616l.jpg",
+    "score": "8.48",
+    "year": 2021,
+    "character": "Bojji",
+    "characterImage": "https://cdn.myanimelist.net/images/characters/5/534710.jpg",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "studio": "Wit Studio"
+  }
+]

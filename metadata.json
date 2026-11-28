@@ -1,0 +1,6 @@
+{
+  "name": "Anime World",
+  "description": "An archival encyclopedia of legendary anime series and their most famous slogans, quotes, and philosophies for anime lovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
